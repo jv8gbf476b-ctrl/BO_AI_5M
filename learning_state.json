@@ -102,10 +102,11 @@
     29400,
     29700,
     30000,
-    30300
+    30300,
+    30600
   ],
   "model_version": 43,
   "last_improve": 24000,
-  "last_check": 30300,
+  "last_check": 30600,
   "best_validation_rate": 52.71294331615641
 }
